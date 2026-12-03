@@ -466,7 +466,8 @@ void assert_failed(uint8_t *file, uint32_t line)
 
 
 ## Output screen shots of proteus  :
- <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/c9377728-33a0-4686-a607-326af44c6327" />
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/62812d05-27bf-40b7-ba22-848e42aa2aa9" />
+
 
  
  ## CIRCUIT DIAGRAM (EXPORT THE GRAPHICS TO PDF AND ADD THE SCREEN SHOT HERE): 
